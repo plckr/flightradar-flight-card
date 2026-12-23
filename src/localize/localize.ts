@@ -13,6 +13,7 @@ const languages: Record<string, DeepObject> = {
   es: (await import('./languages/es.json')).default,
   zh: (await import('./languages/zh.json')).default,
   de: (await import('./languages/de.json')).default,
+  eu: (await import('./languages/eu.json')).default,
 };
 
 type DotPrefix<T extends string, U extends string> = `${T}.${U}`;
